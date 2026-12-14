@@ -1,0 +1,24 @@
+
+# Environnement virtuel Python
+venv/
+.venv/
+env/
+
+# Fichiers Python temporaires
+__pycache__/
+*.py[cod]
+
+# Fichiers système Windows
+Thumbs.db
+.DS_Store
+
+# Configuration locale et secrets
+.env
+.env.*
+
+# Dossiers de configuration des éditeurs
+.vscode/
+.idea/
+
+# Fichiers temporaires
+*.log
